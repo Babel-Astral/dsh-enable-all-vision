@@ -1,0 +1,54 @@
+{
+  "name": "dsh-enable-all-vision",
+  "version": "1.0.0",
+  "description": "One-click enable image input for every model in DeepSeek Harness: a header button that adds `image` to every model's `input` in the profile cordis.patch.yml.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chiyuhan59-debug/dsh-enable-all-vision.git"
+  },
+  "homepage": "https://github.com/chiyuhan59-debug/dsh-enable-all-vision#readme",
+  "bugs": "https://github.com/chiyuhan59-debug/dsh-enable-all-vision/issues",
+  "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "vision", "image-input"],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "README.zh.md",
+    "selftest.mjs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "dependencies": {
+    "yaml": "^2.4.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.2 <0.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-tools": { "optional": true }
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

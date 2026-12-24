@@ -1,0 +1,6 @@
+# dsh-enable-all-vision — bundle patch
+- insert:
+    - id: enable-all-vision
+      name: dsh-enable-all-vision
+      inject:
+        - webServer

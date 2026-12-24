@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Enable all vision",
-    "description": "A switch on the model settings page that lets every model accept images."
+    "description": "A header icon that enables image input for every model in one click."
   }
 }

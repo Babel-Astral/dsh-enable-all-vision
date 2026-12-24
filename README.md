@@ -88,7 +88,7 @@ Or add a row to your profile's `cordis.patch.yml`:
 
 ```yaml
 - insert:
-    - id: dsh-enable-all-vision
+    - id: enable-all-vision
       name: dsh-enable-all-vision
 ```
 

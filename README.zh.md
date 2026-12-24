@@ -77,7 +77,7 @@ chiyuhan59-debug/dsh-enable-all-vision
 
 ```yaml
 - insert:
-    - id: dsh-enable-all-vision
+    - id: enable-all-vision
       name: dsh-enable-all-vision
 ```
 

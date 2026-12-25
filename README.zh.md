@@ -70,7 +70,7 @@ X/Y 个模型支持图片」。
 插件管理里从 GitHub 装：
 
 ```
-chiyuhan59-debug/dsh-enable-all-vision
+Babel-Astral/dsh-enable-all-vision
 ```
 
 或者 profile 的 `cordis.patch.yml` 加一行：

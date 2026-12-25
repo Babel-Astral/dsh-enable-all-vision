@@ -81,7 +81,7 @@ Response shape:
 From DSH's plugin manager, install from GitHub:
 
 ```
-chiyuhan59-debug/dsh-enable-all-vision
+Babel-Astral/dsh-enable-all-vision
 ```
 
 Or add a row to your profile's `cordis.patch.yml`:

@@ -4,10 +4,10 @@
   "description": "One-click enable image input for every model in DeepSeek Harness: a header button that adds `image` to every model's `input` in the profile cordis.patch.yml.",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/chiyuhan59-debug/dsh-enable-all-vision.git"
+    "url": "git+https://github.com/Babel-Astral/dsh-enable-all-vision.git"
   },
-  "homepage": "https://github.com/chiyuhan59-debug/dsh-enable-all-vision#readme",
-  "bugs": "https://github.com/chiyuhan59-debug/dsh-enable-all-vision/issues",
+  "homepage": "https://github.com/Babel-Astral/dsh-enable-all-vision#readme",
+  "bugs": "https://github.com/Babel-Astral/dsh-enable-all-vision/issues",
   "keywords": ["dsh", "deepseek-harness", "dsh-plugin", "vision", "image-input"],
   "type": "module",
   "main": "./index.js",
